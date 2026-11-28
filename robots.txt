@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /xiplay/review/
+
+Sitemap: https://hevix-tech.de/sitemap.xml
