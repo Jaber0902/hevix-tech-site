@@ -73,7 +73,7 @@
   const screen = document.querySelector(".tv-screen");
   if (screen) {
     const channels = [
-      { name: "HEVIX - TECH", now: "Eigene Apps für jeden Bildschirm", progress: 0.32 },
+      { name: "HEVIX - TECH", now: "Einfache Apps für schöne Momente", progress: 0.32 },
       { name: "Apps", now: "Apps für Handy, Tablet und Fernseher", progress: 0.58 },
       { name: "XiPlay", now: "XiPlay, bald im App Store", progress: 0.76 },
     ];
