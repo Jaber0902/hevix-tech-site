@@ -8,7 +8,7 @@
 
 /* HEVIX - TECH · Gestaltung
    Idee: Die Seite ist hell und ruhig, der Fernseher oben ist das eine laute Element.
-   Farben aus Zapp (Orange #FAA829), Überschriften: Nunito (eigene Dateien), Text: Systemschrift – nichts von fremden Servern. */
+   Farben aus Zapp (Orange #FF8A3D), Überschriften: Nunito (eigene Dateien), Text: Systemschrift – nichts von fremden Servern. */
 
 :root {
   color-scheme: light dark;
@@ -21,7 +21,7 @@
   --screen-glow: #24397A;
   --screen-ink: #F2F4F8;
   --screen-soft: #A9B2C9;
-  --orange: #FAA829;
+  --orange: #FF8A3D;
   --on-orange: #14110C;
 
   --font-display: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -136,7 +136,7 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 }
 .nav-links a:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent); }
 .nav-links .nav-cta { margin-left: 6px; color: var(--on-orange); background: var(--orange); }
-.nav-links .nav-cta:hover { color: var(--on-orange); background: #FFB847; }
+.nav-links .nav-cta:hover { color: var(--on-orange); background: #FFA463; }
 
 
 /* Menü auf dem Handy: funktioniert auch ohne JavaScript */
@@ -190,8 +190,8 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
   transition: transform .15s ease, background-color .15s ease, box-shadow .15s ease;
 }
 .btn:active { transform: scale(.97); }
-.btn-primary { background: var(--orange); color: var(--on-orange); box-shadow: 0 10px 28px -14px rgba(250, 168, 41, .9); }
-.btn-primary:hover { background: #FFB847; }
+.btn-primary { background: var(--orange); color: var(--on-orange); box-shadow: 0 10px 28px -14px rgba(255, 138, 61, .9); }
+.btn-primary:hover { background: #FFA463; }
 .btn-quiet { background: color-mix(in srgb, var(--ink) 8%, transparent); color: var(--ink); }
 .btn-quiet:hover { background: color-mix(in srgb, var(--ink) 13%, transparent); }
 .btn-small { min-height: 44px; padding: 0 18px; font-size: .98rem; }
@@ -229,7 +229,7 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
   border-radius: clamp(8px, 1vw, 12px);
   background:
     radial-gradient(120% 90% at 18% 10%, var(--screen-glow) 0%, rgba(36, 57, 122, 0) 55%),
-    radial-gradient(90% 80% at 90% 100%, rgba(250, 168, 41, .16) 0%, rgba(250, 168, 41, 0) 55%),
+    radial-gradient(90% 80% at 90% 100%, rgba(255, 138, 61, .16) 0%, rgba(255, 138, 61, 0) 55%),
     var(--screen);
   color: var(--screen-ink);
   container-type: inline-size;
@@ -290,7 +290,7 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 .mini-browser .page .mh { height: 9cqw; border-radius: 1.2cqw; background: linear-gradient(120deg, #24397A, #0E1630); }
 .mini-browser .page .lines { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4cqw; }
 .mini-browser .page .lines i { height: 5.5cqw; border-radius: 1cqw; background: #DCE2EC; }
-.mini-browser .page .lines i:first-child { background: #FAA829; }
+.mini-browser .page .lines i:first-child { background: #FF8A3D; }
 .mini-phone {
   position: absolute; right: -7cqw; bottom: -4cqw; width: 13cqw; aspect-ratio: 9 / 19;
   border-radius: 2.6cqw; padding: .9cqw; background: #0A0F20;
@@ -299,13 +299,13 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 .mini-phone .page { height: 100%; border-radius: 2cqw; background: #F5F7FB; padding: 1.6cqw 1.2cqw; display: grid; gap: 1cqw; align-content: start; }
 .mini-phone .page i { display: block; height: 1cqw; border-radius: 1cqw; background: #C9D0DE; }
 .mini-phone .page i.h { height: 6cqw; background: linear-gradient(120deg, #24397A, #0E1630); }
-.mini-phone .page i.o { height: 2.4cqw; width: 70%; background: #FAA829; }
+.mini-phone .page i.o { height: 2.4cqw; width: 70%; background: #FF8A3D; }
 
 /* Kanal Zapp */
 .ch-zapp { text-align: center; gap: 2cqw; align-content: center; }
 .ch-zapp > img {
   width: 16cqw; height: 16cqw; margin: 0 auto; border-radius: 3.6cqw;
-  box-shadow: 0 0 0 .25cqw rgba(255, 255, 255, .12), 0 2.5cqw 7cqw -1cqw rgba(250, 168, 41, .45);
+  box-shadow: 0 0 0 .25cqw rgba(255, 255, 255, .12), 0 2.5cqw 7cqw -1cqw rgba(255, 138, 61, .45);
 }
 .ch-zapp p { font-family: var(--font-display); font-weight: 750; font-size: max(3.6cqw, 16px); }
 .ch-zapp .sub { font-weight: 500; font-size: max(2.2cqw, 12px); color: var(--screen-soft); }
@@ -422,7 +422,7 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 .zapp-band {
   background:
     radial-gradient(70% 90% at 0% 0%, rgba(36, 57, 122, .9) 0%, rgba(36, 57, 122, 0) 60%),
-    radial-gradient(60% 80% at 100% 100%, rgba(250, 168, 41, .18) 0%, rgba(250, 168, 41, 0) 60%),
+    radial-gradient(60% 80% at 100% 100%, rgba(255, 138, 61, .18) 0%, rgba(255, 138, 61, 0) 60%),
     var(--screen);
   color: var(--screen-ink);
   border-top: 0;
@@ -430,12 +430,12 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 .zapp-band .head p, .zapp-band .points p { color: var(--screen-soft); }
 .zapp-band .points li { border-color: rgba(255, 255, 255, .12); }
 .zapp-id { display: flex; align-items: center; gap: 18px; margin-bottom: 26px; }
-.zapp-id > img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .12), 0 14px 34px -14px rgba(250, 168, 41, .55); }
+.zapp-id > img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .12), 0 14px 34px -14px rgba(255, 138, 61, .55); }
 .status {
   display: inline-flex; align-items: center; gap: 8px; margin-top: 6px;
   font-size: var(--step--1); font-weight: 650; color: var(--orange);
 }
-.status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 4px rgba(250, 168, 41, .2); }
+.status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 4px rgba(255, 138, 61, .2); }
 .zapp-band .actions { margin-top: 28px; }
 .zapp-band .btn-quiet { background: rgba(255, 255, 255, .1); color: var(--screen-ink); }
 .zapp-band .btn-quiet:hover { background: rgba(255, 255, 255, .16); }
@@ -492,7 +492,7 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 }
 .dev i { display: block; height: .9cqw; border-radius: .6cqw; background: rgba(255, 255, 255, .2); }
 .dev i.h { height: 4.2cqw; background: linear-gradient(120deg, #3A4C86, #24397A); }
-.dev i.o { width: 62%; height: 1.8cqw; background: #FAA829; }
+.dev i.o { width: 62%; height: 1.8cqw; background: #FF8A3D; }
 .dev-phone { width: 10cqw; aspect-ratio: 9 / 19; border-radius: 2.2cqw; }
 .dev-tablet { width: 19cqw; aspect-ratio: 3 / 4; }
 .dev-tablet span { display: grid; grid-template-columns: 1fr 1fr; gap: .8cqw; }
@@ -576,8 +576,8 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 .nas {
   display: grid; gap: 28px; align-items: center; margin-top: 48px;
   padding: 28px; border-radius: var(--radius-l);
-  background: linear-gradient(140deg, rgba(250, 168, 41, .14), rgba(255, 255, 255, .04) 55%);
-  box-shadow: inset 0 0 0 1px rgba(250, 168, 41, .28);
+  background: linear-gradient(140deg, rgba(255, 138, 61, .14), rgba(255, 255, 255, .04) 55%);
+  box-shadow: inset 0 0 0 1px rgba(255, 138, 61, .28);
 }
 @media (min-width: 900px) { .nas { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 48px; padding: 40px; } }
 .nas-title { font-size: var(--step-2); }
