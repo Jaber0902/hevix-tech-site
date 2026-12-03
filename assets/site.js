@@ -75,7 +75,7 @@
     const channels = [
       { name: "HEVIX - TECH", now: "Einfache Apps für schöne Momente", progress: 0.32 },
       { name: "Apps", now: "Apps für Handy, Tablet und Fernseher", progress: 0.58 },
-      { name: "XiPlay", now: "XiPlay, bald im App Store", progress: 0.76 },
+      { name: "XiPlay", now: "XiPlay, jetzt im App Store", progress: 0.76 },
     ];
     const views = [...screen.querySelectorAll(".channel")];
     const num = screen.querySelector(".ib-num");
