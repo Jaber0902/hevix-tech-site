@@ -3,7 +3,7 @@
 # - Kanäle: zwei frei lizenzierte Teststreams mit Blender-Filmen (CC BY), damit die Live-TV-Funktionen
 #   (Senderliste, Umschalten, Favoriten) prüfbar sind. Es sind KEINE Sender Dritter enthalten.
 # - Blender Open Movies und Caminandes: (CC) Blender Foundation | studio.blender.org – CC BY 3.0/4.0.
-#   Dateien von download.blender.org bzw. archive.org.
+#   Dateien von upload.wikimedia.org (Commons, 1080p), download.blender.org bzw. archive.org.
 # - Kein TV-Guide (url-tvg).
 # Vor dem Einreichen alle Einträge prüfen – Adressen ändern sich gelegentlich.
 #EXTINF:-1 tvg-chno="1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/500px-Big_buck_bunny_poster_big.jpg" group-title="Kanäle",Big Buck Bunny (Teststream)
@@ -11,15 +11,15 @@ https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="Kanäle",Tears of Steel (Teststream)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/500px-Big_buck_bunny_poster_big.jpg" group-title="Blender Open Movies",Big Buck Bunny (2008)
-https://archive.org/download/BigBuckBunnyFULLHD60FPS/Big%20Buck%20Bunny%20-%20FULL%20HD%2060FPS.mp4
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Big_Buck_Bunny_4K.webm/Big_Buck_Bunny_4K.webm.1080p.vp9.webm
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Blender Open Movies",Sintel (2010)
-https://download.blender.org/durian/movies/Sintel.2010.1080p.mkv
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f1/Sintel_movie_4K.webm/Sintel_movie_4K.webm.1080p.vp9.webm
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="Blender Open Movies",Tears of Steel (2012)
 https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Spring2019AlphaPosterBlender.jpg/500px-Spring2019AlphaPosterBlender.jpg" group-title="Blender Open Movies",Spring (2019)
-https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Spring_-_Blender_Open_Movie.webm/Spring_-_Blender_Open_Movie.webm.1080p.vp9.webm
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Sprite_Fright-movie_poster.jpg/500px-Sprite_Fright-movie_poster.jpg" group-title="Blender Open Movies",Sprite Fright (2021)
-https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.1080p.vp9.webm
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Blender%20Foundation%20-%20Caminandes%20-%20Episode%203%20-%20Llamigos%20-%20Koro%20and%20Oti%20share%20more%20food%20to%20eat%20at%20night.png?width=500" group-title="Blender Serien",Caminandes S01E01 Llama Drama
 https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Blender%20Foundation%20-%20Caminandes%20-%20Episode%202%20-%20Gran%20Dillama%20-%20The%20Earth%20and%20the%20Sun%20turn%20dark%20while%20Koro%20accidentally%20electrocuted%20by%20an%20electric%20fence.png?width=500" group-title="Blender Serien",Caminandes S01E02 Gran Dillama
