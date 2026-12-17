@@ -4,29 +4,22 @@
 #   (Senderliste, Umschalten, Favoriten) prüfbar sind. Es sind KEINE Sender Dritter enthalten.
 # - Blender Open Movies und Caminandes: (CC) Blender Foundation | studio.blender.org – CC BY 3.0/4.0.
 #   Dateien von download.blender.org bzw. archive.org.
-# - Nosferatu (1922): gemeinfrei (Murnau † 1931, Galeen † 1949). Datei von archive.org.
 # - Kein TV-Guide (url-tvg).
 # Vor dem Einreichen alle Einträge prüfen – Adressen ändern sich gelegentlich.
-#EXTINF:-1 tvg-chno="1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/320px-Big_buck_bunny_poster_big.jpg" group-title="Kanäle",Big Buck Bunny (Teststream)
+#EXTINF:-1 tvg-chno="1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/500px-Big_buck_bunny_poster_big.jpg" group-title="Kanäle",Big Buck Bunny (Teststream)
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="Kanäle",Tears of Steel (Teststream)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/BigBuckBunny_124" group-title="Blender Open Movies",Big Buck Bunny (2008)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/500px-Big_buck_bunny_poster_big.jpg" group-title="Blender Open Movies",Big Buck Bunny (2008)
 https://archive.org/download/BigBuckBunnyFULLHD60FPS/Big%20Buck%20Bunny%20-%20FULL%20HD%2060FPS.mp4
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Blender Open Movies",Sintel (2010)
 https://download.blender.org/durian/movies/Sintel.2010.1080p.mkv
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="Blender Open Movies",Tears of Steel (2012)
 https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/spring_blenderopenmovie" group-title="Blender Open Movies",Spring (2019)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Spring2019AlphaPosterBlender.jpg/500px-Spring2019AlphaPosterBlender.jpg" group-title="Blender Open Movies",Spring (2019)
 https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/sprite-fright" group-title="Blender Open Movies",Sprite Fright (2021)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Sprite_Fright-movie_poster.jpg/500px-Sprite_Fright-movie_poster.jpg" group-title="Blender Open Movies",Sprite Fright (2021)
 https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/charge-blender-open-movie-1608p" group-title="Blender Open Movies",Charge (2022)
-https://archive.org/download/charge-blender-open-movie-1608p/Charge%20-%20Blender%20Open%20Movie%201608p.mp4
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/wing_it" group-title="Blender Open Movies",Wing It! (2023)
-https://archive.org/download/wing_it/wing_it.ia.mp4
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/Nosferatu1922" group-title="Klassiker",Nosferatu (1922)
-https://archive.org/download/Nosferatu1922/Nosferatu.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Caminandes1LlamaDrama" group-title="Blender Serien",Caminandes S01E01 Llama Drama
 https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Caminandes2GranDillama" group-title="Blender Serien",Caminandes S01E02 Gran Dillama
