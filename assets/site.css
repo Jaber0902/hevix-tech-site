@@ -629,3 +629,8 @@ h2 svg.bx { stroke-width: 20; }
 h1 svg.bx { stroke-width: 22; }
 .bxw { white-space: nowrap; }
 .btn-primary svg.bx { --bx-slash: currentColor; }
+
+/* "XiDoc": the dot of the i is a small orange square, never higher than the capitals. */
+.xidot { position: relative; display: inline-block; }
+.xidot::after { content: ""; position: absolute; left: 50%; top: .22em; width: .13em; height: .13em; transform: translateX(-50%);
+  background: linear-gradient(45deg, #F27A12, #FBB13C); border-radius: .015em; }
