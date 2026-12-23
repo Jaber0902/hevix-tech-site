@@ -644,3 +644,10 @@ h1 svg.bx { stroke-width: 22; }
 h2 .bxd { --s: 20; }
 h1 .bxd { --s: 22; }
 .btn-primary .bxd { background: currentColor; }
+
+/* Offizielle Store-Abzeichen (gleich hoch: 48px sichtbar; Googles Bild hat oben und unten einen eigenen Rand) */
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; flex-basis: 100%; }
+.store-badge { display: block; line-height: 0; border-radius: 8px; }
+.store-badge img { display: block; height: 48px; width: auto; max-width: none; }
+.store-badge.sb-google img { height: 63.8px; margin: -7.9px 0; }
+.badge-note { margin-top: 12px; font-size: 12px; opacity: .65; }
