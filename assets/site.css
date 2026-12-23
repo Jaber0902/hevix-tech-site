@@ -655,3 +655,6 @@ h1 .bxd { --s: 22; }
 .store-badge.sb-google { flex: 0 1 165px; }
 .store-badge.sb-google img { margin: -4.8% 0; }
 .badge-note { margin-top: 12px; font-size: 12px; opacity: .65; }
+.quiet-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 16px; font-size: 14px; }
+.quiet-links a { opacity: .8; text-decoration: underline; text-underline-offset: 3px; color: inherit; padding: 4px 0; }
+.quiet-links a:hover { opacity: 1; }
