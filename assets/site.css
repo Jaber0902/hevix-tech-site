@@ -662,3 +662,22 @@ h1 .bxd { --s: 22; }
 .quiet-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 16px; font-size: 14px; }
 .quiet-links a { opacity: .8; text-decoration: underline; text-underline-offset: 3px; color: inherit; padding: 4px 0; }
 .quiet-links a:hover { opacity: 1; }
+
+/* ---------- Apps gleich oben ---------- */
+.hero-apps { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 14px; scroll-margin-top: 96px; }
+.hero-app {
+  display: grid; grid-template-columns: 60px minmax(0, 1fr) auto; align-items: center; gap: 12px 14px;
+  padding: 16px; border-radius: 22px;
+  background: var(--paper-raised); border: 1px solid var(--line);
+  box-shadow: 0 18px 40px -30px rgba(14, 22, 48, .55);
+}
+.hero-app > img { width: 60px; height: 60px; border-radius: 14px; }
+.hero-app h2 { font-size: var(--step-1); }
+.hero-app p { font-size: var(--step--1); line-height: 1.45; color: var(--ink-soft); margin-top: 3px; }
+.hero-app h2 svg.bx { stroke-width: 18; }
+.hero-more { align-self: start; display: inline-flex; align-items: center; min-height: 32px; padding: 0 14px; border-radius: 999px; font-size: var(--step--1); font-weight: 700; text-decoration: none; background: color-mix(in srgb, var(--ink) 8%, transparent); }
+.hero-more:hover { background: color-mix(in srgb, var(--ink) 14%, transparent); }
+.hero-app .badges { grid-column: 1 / -1; }
+.hero-soon { margin-top: 14px; display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: var(--step--1); color: var(--ink-soft); }
+.hero-soon::before { content: "+"; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px dashed var(--orange); color: var(--orange); font-weight: 800; }
+.hero-app .badges .store-badge { flex: 0 1 calc((100% - 2 * clamp(6px, 2vw, 12px)) / 3); max-width: 148px; }

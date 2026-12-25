@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HEVIX - TECH – Einfache Apps für schöne Momente</title>
-<meta name="description" content="HEVIX - TECH entwickelt eigene Apps für Handy, Tablet und Fernseher und veröffentlicht sie selbst. Die erste App: XiPlay für Fire TV, Android TV, Apple TV und iPad.">
+<meta name="description" content="HEVIX - TECH entwickelt eigene Apps für Handy, Tablet und Fernseher und veröffentlicht sie selbst. Jetzt da: XiPlay für Fire TV, Android TV, Apple TV und iPad sowie XiDoc für iPhone und iPad.">
 <link rel="canonical" href="https://hevix-tech.de/">
 <meta name="theme-color" content="#EDF0F5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A0F22" media="(prefers-color-scheme: dark)">
@@ -17,7 +17,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=25">
+<link rel="stylesheet" href="/assets/site.css?v=27">
 <script>document.documentElement.classList.add("js")</script>
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/site.js?v=11" defer></script>
@@ -60,6 +60,7 @@
         <ul>
           <li><a href="#apps">Apps</a></li>
           <li><a href="#xiplay"><span translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span>iPlay</span></span></a></li>
+          <li><a href="/xidoc/"><span translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span><span class="xidot" aria-hidden="true">ı</span><span class="sr-only">i</span>Doc</span></span></a></li>
           <li class="sep"><a href="#ueber"><span>Über <span translate="no"><span class="bxw">HEVI<svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span></span>&nbsp;<span class="bxd" aria-hidden="true"></span><span class="sr-only">-</span>&nbsp;TECH</span></span></a></li>
           <li><a href="#kontakt">Kontakt</a></li>
           <li><a href="/impressum.html">Impressum</a></li>
@@ -75,11 +76,34 @@
     <div class="wrap">
       <div class="hero-text">
         <h1 id="titel">Einfache Apps für schöne Momente.</h1>
-        <p class="lead"><span translate="no"><span class="bxw">HEVI<svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span></span>&nbsp;<span class="bxd" aria-hidden="true"></span><span class="sr-only">-</span>&nbsp;TECH</span> entwickelt eigene Apps für Handy, Tablet und Fernseher und bringt sie in die App-Stores. Die erste App ist <span translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span>iPlay</span></span>, der Player für Fire&nbsp;TV, Android&nbsp;TV, Apple&nbsp;TV und iPad.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#xiplay"><span><span translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span>iPlay</span></span> ansehen</span></a>
-          <a class="btn btn-quiet" href="#kontakt">Kontakt</a>
-        </div>
+        <p class="lead"><span translate="no"><span class="bxw">HEVI<svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span></span>&nbsp;<span class="bxd" aria-hidden="true"></span><span class="sr-only">-</span>&nbsp;TECH</span> entwickelt eigene Apps für Handy, Tablet und Fernseher. Zwei sind schon da:</p>
+        <ul class="hero-apps" id="apps" aria-label="Unsere Apps">
+          <li class="hero-app">
+            <img src="/assets/zapp-icon.png" srcset="/assets/zapp-icon@2x.png 2x" alt="" width="60" height="60" decoding="async">
+            <div>
+              <h2 translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span>iPlay</span></h2>
+              <p>Der Player für Fire&nbsp;TV, Android&nbsp;TV, Apple&nbsp;TV und iPad.</p>
+            </div>
+            <a class="hero-more" href="#xiplay" aria-label="Mehr zu XiPlay">Mehr</a>
+            <div class="badges">
+              <a class="store-badge sb-apple" href="https://apps.apple.com/de/app/xiplay-media-player/id6839331146" rel="noopener"><img src="/assets/badges/app-store-de.svg" alt="XiPlay im App Store laden, für Apple TV und iPad" width="144" height="48"></a>
+              <a class="store-badge sb-amazon" href="https://www.amazon.de/dp/B0HSQLFDFB" rel="noopener"><img src="/assets/badges/amazon-appstore-de.png" alt="XiPlay im Amazon Appstore, für Fire TV" width="163" height="48"></a>
+              <a class="store-badge sb-google" href="https://play.google.com/store/apps/details?id=de.hevixtech.xiplay" rel="noopener"><img src="/assets/badges/google-play-de.png" alt="XiPlay bei Google Play, für Android TV" width="165" height="64"></a>
+            </div>
+          </li>
+          <li class="hero-app">
+            <img src="/assets/xidoc-icon.png" srcset="/assets/xidoc-icon@2x.png 2x" alt="" width="60" height="60" decoding="async">
+            <div>
+              <h2 translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span><span class="xidot" aria-hidden="true">ı</span><span class="sr-only">i</span>Doc</span></h2>
+              <p>Der digitale Aktenschrank für iPhone und iPad. Kostenlos.</p>
+            </div>
+            <a class="hero-more" href="/xidoc/" aria-label="Mehr zu XiDoc">Mehr</a>
+            <div class="badges">
+              <a class="store-badge sb-apple" href="https://apps.apple.com/de/app/xidoc/id6851144427" rel="noopener"><img src="/assets/badges/app-store-de.svg" alt="XiDoc im App Store laden, für iPhone und iPad" width="144" height="48"></a>
+            </div>
+          </li>
+        </ul>
+        <p class="hero-soon">Weitere Apps folgen.</p>
       </div>
 
       <figure class="tv">
@@ -131,48 +155,6 @@
         <ul class="channel-list" aria-label="Kanäle"></ul>
         <figcaption class="sr-only" aria-live="polite" id="kanal-ansage">Kanal 1: <span translate="no"><span class="bxw">HEVI<svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span></span>&nbsp;<span class="bxd" aria-hidden="true"></span><span class="sr-only">-</span>&nbsp;TECH</span></figcaption>
       </figure>
-    </div>
-  </section>
-
-  <section class="section shelf-section" id="apps" aria-labelledby="apps-titel">
-    <div class="wrap split">
-      <div class="head shelf-head">
-        <h2 id="apps-titel">Apps von <span translate="no"><span class="bxw">HEVI<svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span></span>&nbsp;<span class="bxd" aria-hidden="true"></span><span class="sr-only">-</span>&nbsp;TECH</span></h2>
-        <p>Selbst entwickelt, selbst veröffentlicht und dauerhaft gepflegt.</p>
-      </div>
-      <ul class="shelf">
-        <li class="app-card">
-          <img src="/assets/zapp-icon.png" srcset="/assets/zapp-icon@2x.png 2x" alt="" width="88" height="88" loading="lazy" decoding="async">
-          <div class="app-body">
-            <h3 translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span>iPlay</span></h3>
-            <p>Der Player für Ihre eigenen Senderlisten, Filme und Serien und für Videos vom eigenen Netzwerklaufwerk.</p>
-            <ul class="chips" aria-label="Geräte"><li>Fire&nbsp;TV</li><li>Android&nbsp;TV</li><li>Apple&nbsp;TV</li><li>iPad</li></ul>
-          </div>
-          <div class="app-foot">
-            <span class="status">Jetzt für Fire&nbsp;TV, Android&nbsp;TV, Apple&nbsp;TV und iPad</span>
-            <a class="btn btn-primary btn-small" href="#xiplay"><span>Mehr zu <span translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span>iPlay</span></span></span></a>
-          </div>
-        </li>
-        <li class="app-card">
-          <img src="/assets/xidoc-icon.png" srcset="/assets/xidoc-icon@2x.png 2x" alt="" width="88" height="88" loading="lazy" decoding="async">
-          <div class="app-body">
-            <h3 translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span><span class="xidot" aria-hidden="true">ı</span><span class="sr-only">i</span>Doc</span></h3>
-            <p>Scannt Rechnungen und Papiere, erkennt sie auf dem Gerät und legt sie als PDF im eigenen Ordner ab.</p>
-            <ul class="chips" aria-label="Geräte"><li>iPhone</li><li>iPad</li></ul>
-          </div>
-          <div class="app-foot">
-            <span class="status">Kostenlos, bald im App&nbsp;Store</span>
-            <a class="btn btn-primary btn-small" href="/xidoc/"><span>Mehr zu <span translate="no"><span class="bxw"><svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span><span class="xidot" aria-hidden="true">ı</span><span class="sr-only">i</span>Doc</span></span></span></a>
-          </div>
-        </li>
-        <li class="app-card app-next" aria-label="Die nächste App ist in Arbeit">
-          <div class="next-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#mark"/></svg></div>
-          <div class="app-body">
-            <h3>Die nächste App</h3>
-            <p>Ist in Arbeit. Hier erscheint sie, sobald sie fertig ist.</p>
-          </div>
-        </li>
-      </ul>
     </div>
   </section>
 
