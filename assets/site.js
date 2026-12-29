@@ -76,6 +76,7 @@
       { name: "HEVIX - TECH", now: "Einfache Apps für schöne Momente", progress: 0.32 },
       { name: "Apps", now: "Apps für Handy, Tablet und Fernseher", progress: 0.58 },
       { name: "XiPlay", now: "XiPlay, jetzt im App Store", progress: 0.76 },
+      { name: "XiDoc", now: "Der digitale Aktenschrank", progress: 0.44 },
     ];
     const views = [...screen.querySelectorAll(".channel")];
     const num = screen.querySelector(".ib-num");
@@ -90,6 +91,7 @@
     const announce = document.getElementById("kanal-ansage");
     const list = document.querySelector(".channel-list");
     const logoMark = logo.innerHTML;
+    const ICONS = { XiPlay: "/assets/zapp-icon.png", XiDoc: "/assets/xidoc-icon.png" };
     let current = 0;
     let busy = null;
 
@@ -107,7 +109,8 @@
 
     // Markennamen mit dem Logo-X (oranger Strich oben)
     const BX = '<svg class="bx" viewBox="0 0 97 100" aria-hidden="true"><use href="#bx"/></svg><span class="sr-only">X</span>';
-    const brand = (t) => t.replace(/HEVIX/g, '<span class="bxw">HEVI' + BX + "</span>").replace(/XiPlay/g, '<span class="bxw">' + BX + "iPlay</span>");
+    const brand = (t) => t.replace(/HEVIX/g, '<span class="bxw">HEVI' + BX + "</span>").replace(/XiPlay/g, '<span class="bxw">' + BX + "iPlay</span>")
+      .replace(/XiDoc/g, '<span class="bxw">' + BX + '<span class="xidot" aria-hidden="true">ı</span><span class="sr-only">i</span>Doc</span>');
 
     function paintInfo(i) {
       const c = channels[i];
@@ -117,9 +120,7 @@
       now.innerHTML = brand(`Jetzt: ${c.now}`);
       next.innerHTML = brand(`Danach: ${n.name}`);
       bar.style.width = `${Math.round(c.progress * 100)}%`;
-      logo.innerHTML = c.name === "XiPlay"
-        ? '<img src="/assets/zapp-icon.png" alt="">'
-        : logoMark;
+      logo.innerHTML = ICONS[c.name] ? `<img src="${ICONS[c.name]}" alt="">` : logoMark;
       dots.forEach((d, k) => d.setAttribute("aria-current", k === i ? "true" : "false"));
     }
 
