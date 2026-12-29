@@ -607,6 +607,7 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 .wordmark img { display: block; height: 1em; width: auto; }
 /* XiPlay-Logo in Ebenen (animiert per site.js) – sieht in Ruhe genau aus wie xiplay-logo.svg */
 .wordmark .xp-logo { display: block; height: 1em; width: auto; aspect-ratio: 397 / 120; overflow: visible; }
+.wordmark .xd-logo { aspect-ratio: 364.3 / 120; }
 .zapp-id h2.wordmark { font-size: 3.1rem; line-height: 1; margin: 0 0 6px; }
 .ch-zapp p.wordmark { font-size: max(4.2cqw, 18px); line-height: 1; display: flex; justify-content: center; }
 

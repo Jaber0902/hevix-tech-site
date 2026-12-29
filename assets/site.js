@@ -2,7 +2,8 @@
    - Fernseher: einschalten (einmal beim Laden), Kanäle wechseln per Knopf, Pfeiltaste, Wischen oder Kanalliste
    - Uhr in der Infoleiste
    - Menü auf dem Handy schließen, E-Mail-Adresse kopieren
-   - XiPlay-Logo: Schläger-Animation wie in der App (Bereich XiPlay und Kanal XiPlay im Fernseher)
+   - XiPlay-Logo: Schläger-Animation wie in der App (Bereich XiPlay und Kanal XiPlay im Fernseher),
+     dieselbe Bewegung für das XiDoc-Logo im Kanal XiDoc (dort fliegt das Blatt statt des Dreiecks)
    Ohne GSAP oder bei „Bewegung reduzieren“ passiert alles sofort, ohne Animation. */
 (function () {
   "use strict";
@@ -26,8 +27,8 @@
     const ps = svg.querySelector(".xp-ps");
     const glow = svg.querySelector(".xp-glow");
     g.set(bar, { svgOrigin: "11.35 85.23" });   // unteres Ende des Balkens
-    g.set(pr, { svgOrigin: "97.7 9.8" });       // Mitte des Dreiecks
-    g.set(ps, { svgOrigin: "97.7 19.6" });      // Unterkante des Dreiecks
+    g.set(pr, { svgOrigin: svg.dataset.mitte || "97.7 9.8" });   // Mitte des Dreiecks (XiDoc: des Blatts)
+    g.set(ps, { svgOrigin: svg.dataset.fuss || "97.7 19.6" });   // Unterkante
     return g.timeline({ paused: true })
       // Balken: versinken – ausgeholt auftauchen – weiter ausholen – Schwung bis zum Treffer – zurückfedern
       .to(bar, { y: 110, duration: 0.35, ease: "power1.in" }, 0)
